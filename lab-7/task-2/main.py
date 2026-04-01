@@ -12,7 +12,7 @@ def main():
         print(item)
         print(item.get_info())
         print(item.use())
-        print("-" * 40)
+        print("\n")
 
     print("Polymorphism:")
     for item in items:
